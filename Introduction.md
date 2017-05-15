@@ -2,11 +2,11 @@
 
 ##Library Collection of utilities. Using the utilities, developers can ease the work. This doesn't tell user how to develop product.For e.g. jquery
 
-##JPA - Java Persistence API The Java Persistence API is a Java specification for accessing, persisting, & managing    data between Java Objects/Classes and relational database.
+##JPA - Java Persistence API The Java Persistence API is a Java specification for accessing, persisting, & managing       data between Java Objects/Classes and relational database.
 Defined as a part of EJB 3.0. JPA is considered the standard industry approach for ORM like Hibernate,
  Spring Data etc.
 
-    JPA is specification .i.e it tells any ORM what interfaces to expose to application developers
+  *  JPA is specification .i.e it tells any ORM what interfaces to expose to application developers
     JPA is just a specification & not a product, it cannot perform persistence or anything else by itself.
     JPA is just a set of interfaces, and requires implementation. There are open-souce & commercial JPA 
 implementation to choose from like Hibernate.
